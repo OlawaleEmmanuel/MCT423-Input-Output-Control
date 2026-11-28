@@ -1,16 +1,19 @@
 
- MCT 423: Input & Output Control – Intelligent AI
+# MCT 423: Input & Output Control – Intelligent AI
 
- Project Overview
+## Project Overview
+
 A pushbutton-controlled LED system simulated using two microcontroller platforms: Arduino Uno and ESP32.
 
 The project demonstrates digital input processing, conditional programming, and output control.
 
- Software Used
+## Software Used
+
 - Wokwi Online Simulator
 - Arduino Programming Framework
 
- Components
+## Components
+
 - Arduino Uno
 - ESP32 DevKit V1
 - LED
@@ -19,26 +22,24 @@ The project demonstrates digital input processing, conditional programming, and 
 - Breadboard
 - Connecting wires
 
- Arduino Uno Simulation
+## Arduino Uno Simulation
 
-Wokwi Link:  
-https://wokwi.com/projects/481796267905166337
+**Wokwi Simulation:** [Open Arduino Simulation](https://wokwi.com/projects/481796267905166337)
 
 ![Arduino Circuit](arduino.png)
 
-ESP32 Simulation
+## ESP32 Simulation
 
-Wokwi Link:
-https://wokwi.com/projects/481840379198681089
+**Wokwi Simulation:** [Open ESP32 Simulation](https://wokwi.com/projects/481840379198681089)
 
 ![ESP32 Circuit](esp32.png)
 
- Project Report
+## Project Report
 
-[Download the MCT 423 Technical Report](MCT423-Input-Output-Control.docx)
+[View and download the technical report](MCT423-Input-Output-Control.docx)
 
- Author
-OlawaleEmmanuel
+## Author
 
-Mechatronics Engineering
+**OlawaleEmmanuel**
 
+Department of Mechatronics Engineering
