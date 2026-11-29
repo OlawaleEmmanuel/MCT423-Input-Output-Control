@@ -40,6 +40,6 @@ The project demonstrates digital input processing, conditional programming, and 
 
 ## Author
 
-**OlawaleEmmanuel**
+**OlawaleEmmanuel(U24MTE2003)**
 
 Department of Mechatronics Engineering
