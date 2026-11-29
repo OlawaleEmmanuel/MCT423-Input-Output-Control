@@ -79,7 +79,7 @@ The project demonstrates digital input processing, conditional programming, and 
 
 ## Project Report
 
-[View and download the technical report](MCT423-Input-Output-Control.docx)
+MCT423-Input-Output-Control (U24MTE2003).docx
 
 
 Department of Mechatronics Engineering
